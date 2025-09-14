@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+ /*basic part start*/
+ #basicpart{
+ background: linear-gradient(
+    to right, #1a1f1c, #332822, #4a3027, #6b3f32, #7c4b3b, #8a5b48, #75695e,#4d5852, #244145, #092e35);
+height: 700px;
+padding: 200px;
+ }
+ button{
+background-image: linear-gradient(to right top, #7f5656, #895b61, #91616e, #99687b, #9f6f8a, #a37a9a, #a686a9, #a892b7, #aca4c7, #b2b6d4, #bbc7de, #c8d7e8);
+margin: 30px 20px 30px 0px;
+padding: 20px 40px;
+border: none;
+border-radius: 12px;
+
+} 
+.box{
+    height: 250px;
+    width: 250px;
+    border-radius: 12px;
+background-image: linear-gradient(to right top, #ffe8f5, #ddc4d5, #bba2b7, #99819a, #78627f, #73556f, #6c495e, #643d4d, #694342, #674c3d, #605640, #595e4a);
+}
+
+/*birthday part start*/
+#birth{
+    background-image: linear-gradient(to right top, #3a6eb6, #466ab6, #5167b5, #5c62b3, #665eb1, #5666b9, #426dbf, #2574c4, #0085c6, #0093be, #009eae, #00a79c);
+    height: 250px;
+    margin: 100px 0;
+
+}
+.birthday{
+        height: 100px;
+        text-align: center;
+    width: 150px;
+    border-radius: 15px;
+background-image: linear-gradient(to right top, #20334d, #2e2e4a, #3b2944, #44233a, #491f2e, #4e2128, #512421, #52281b, #57311a, #5b3c1a, #5c461b, #5c511f);border-radius: 12px;
+}
+.birthday h3{
+    text-align: center;
+    color: #ffff;
+    font-size: 20px;
+    font-weight: 700;
+    padding-top: 10px;
+    letter-spacing: 3px;
+}
+/*birthday part end*/
+/*birthday part start*/
+@import url(//fonts.googleapis.com/css?family=Montserrat:400,700);
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+}
+
+.col-md-4 {
+  text-align: center;
+  padding-bottom: 50px;
+  border-right: 1px dashed black;
+}
+
+.col-md-4:last-child {
+  border-right: 0px solid black;
+}
+
+.counter {
+  animation-duration: 1s;
+  animation-delay: 0s;
+}
+
+i {
+  font-size: 20px !Important;
+}
+
+@media (max-width: 991px) {
+  .col-md-4 {
+    border-right: 0px dashed black;
+    border-bottom: 1px dashed black;
+    width: 50%;
+    margin: auto auto;
+  }
+  
+  .col-md-4:last-child {
+    border-bottom: 0px dashed black;
+  }
+}
+/*birthday part end*/
